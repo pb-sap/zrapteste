@@ -1,0 +1,14 @@
+CLASS zbp_01_conn DEFINITION
+  PUBLIC
+  ABSTRACT
+  FINAL
+  FOR BEHAVIOR OF z01_i_conn.
+
+protected section.
+private section.
+ENDCLASS.
+
+
+
+CLASS ZBP_01_CONN IMPLEMENTATION.
+ENDCLASS.

@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_RAP_TABLE'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_RAP_TABLE'
+  }
+}
+define service Z01CONN provider contracts odata_v4_ui {
+  expose ZC_RAP_TABLE as Connections;
+}

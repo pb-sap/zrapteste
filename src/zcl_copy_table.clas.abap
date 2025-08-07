@@ -1,0 +1,33 @@
+CLASS zcl_copy_table DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+
+    INTERFACES if_oo_adt_classrun .
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS zcl_copy_table IMPLEMENTATION.
+
+
+  METHOD if_oo_adt_classrun~main.
+
+
+    DATA tb_copy TYPE TABLE OF ZRAP_TABLE.
+
+    SELECT
+        FROM /DMO/FLIGHT
+        FIELDS *
+        INTO CORRESPONDING FIELDS OF TABLE @tb_copy.
+
+    LOOP AT tb_copy INTO DATA(row).
+        INSERT ZRAP_TABLE FROM @row.
+    ENDLOOP.
+
+  ENDMETHOD.
+ENDCLASS.
